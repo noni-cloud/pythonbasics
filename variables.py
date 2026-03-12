@@ -3,7 +3,7 @@ first_name="Deez"
 last_name="Jonte"
 First_name="Wilbafos"
 age=6
-print("My name is ", first_name+" "+last_name)
+print("My name is "first_name+" + "last_name)
 print(f"My name is {first_name} {last_name}")
 num1=30
 num2=12
